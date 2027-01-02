@@ -2,7 +2,7 @@
 # Autor: Mau
 # Cambia el aporte y vuelve a correrlo para ver que pasa.
 
-aporte_semanal = 200
+aporte_semanal = 300
 empresas = ["Cemex", "Walmart de Mexico", "Fibra Uno", "FEMSA"]
 
 print("Mi plan de inversion")
