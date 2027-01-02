@@ -9,6 +9,7 @@ Este repositorio es mi cuaderno de práctica: aquí guardo los ejercicios que vo
 | Archivo | Qué hace |
 |---|---|
 | `hola.py` | Mi primer programa en Python |
+| `ejercicio-01.py` | Imprime mi ciclo de inversión de GBM ($200 por semana) |
 
 ## En proceso
 
